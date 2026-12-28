@@ -1,0 +1,16 @@
+dist/
+node_modules/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+.wrangler/
+wrangler.toml
+.openai/hosting.json
+.preview-profile/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.tar.gz
+discovery-candidates.json
