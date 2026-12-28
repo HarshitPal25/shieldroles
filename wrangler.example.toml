@@ -1,0 +1,20 @@
+name = "shieldroles-india"
+main = "dist/server/index.js"
+compatibility_date = "2026-12-21"
+workers_dev = true
+
+# For optional Google sync, set APP_ORIGIN to the exact deployed HTTPS origin
+# and add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET as Worker secrets.
+# SEARCHAPI_KEY, HIMALAYAS_API_KEY, JOOBLE_IN_API_KEY and SMARTRECRUITERS_API_KEY
+# are optional Worker secrets. Set SEARCHAPI_PUBLISHERS in Worker variables to
+# restrict SearchApi imports to a subset of the default "indeed,naukri".
+
+# Copy to wrangler.toml and supply your own D1 database identifier.
+[[d1_databases]]
+binding = "DB"
+database_name = "shieldroles"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "drizzle"
+
+[triggers]
+crons = ["2-59/5 * * * *"]

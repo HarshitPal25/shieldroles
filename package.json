@@ -1,0 +1,16 @@
+{
+  "name": "shieldroles-india",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "deploy": "npm test && node scripts/deploy.mjs",
+    "refresh": "node scripts/build.mjs && node scripts/refresh.mjs",
+    "refresh:boards": "node scripts/build.mjs && node scripts/refresh-boards.mjs",
+    "discover": "node scripts/discover.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
